@@ -1,16 +1,16 @@
 {
     "description": "Popular open source web browser. Cross-platform and available in many languages.",
     "homepage": "https://www.mozilla.org/zh-CN/firefox/new/",
-    "version": "161.0",
+    "version": "161.0.1",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win64/zh-CN/Firefox%20Setup%20161.0.exe#/firefox.7z",
-            "hash": "sha512:d442c5a7c3398a9f435c7a2788e128c1d68f150c795511d4baea81b5a8049101ce25572bafb5526daa2382584efe3c6ea7be7ca9eb0bf560ba53a43f780d09ef"
+            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/zh-CN/Firefox%20Setup%20161.0.1.exe#/firefox.7z",
+            "hash": "sha512:19f5a55b0b381f6110f7a2217a4fbe7b4d245f5a93268bc2e420022c752ffa913560bbf5f27c18b499a80198fcfaafbe173a8c7f1818392fd67981f6c7418d41"
         },
         "32bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0/win32/zh-CN/Firefox%20Setup%20161.0.exe#/firefox.7z",
-            "hash": "sha512:1ed2d31c87782fa13d14347cb8e1f4b46525d316dcdc77855d3e58c4bf05a6d817fb351c5552f7c4a6e413bda09c419113af314eae671ed61bd0044f73cae088"
+            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win32/zh-CN/Firefox%20Setup%20161.0.1.exe#/firefox.7z",
+            "hash": "sha512:11b1b21c8231ab32591d66599069e85a301a0a8a50afe9dcd326106b42f465547043a0fa66789522abc2d7ed025c2dbc13fc4724296c48ed703b7a5eba6b4ec9"
         }
     },
     "extract_dir": "core",
