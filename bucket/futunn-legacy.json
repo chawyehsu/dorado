@@ -2,9 +2,9 @@
     "homepage": "https://www.futunn.com/",
     "description": "Powerful tool facilitating trading and providing market information and data for Hong Kong, US and China A-Share Stocks",
     "license": "Proprietary",
-    "version": "16.40.25258",
-    "url": "https://softwaredownload.futunn.com/FTNN_legacy_16.40.25258.exe#/ftnn_16.40.25258.7z",
-    "hash": "c4751aac6cad04d4b2904eaea4702d5c12095ec01180f95aefb75d7d3145ea58",
+    "version": "16.42.25458",
+    "url": "https://softwaredownload.futunn.com/FTNN_legacy_16.42.25458.exe#/ftnn_16.42.25458.7z",
+    "hash": "6cf3e356b972423f8b5e3502b269e72e6940a5f74c67049c60f3d97ac7a09730",
     "post_install": [
         "@('$PLUGINSDIR', '$_14_') | ForEach-Object {",
         "    Remove-Item \"$dir\\$_\" -Recurse -Force",
