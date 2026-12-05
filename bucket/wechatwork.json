@@ -1,13 +1,13 @@
 {
     "homepage": "https://work.weixin.qq.com/",
     "description": "Messaging and calling application for business",
-    "version": "5.0.16.6015",
+    "version": "5.0.16.6016",
     "license": {
         "identifier": "Proprietary",
         "url": "https://work.weixin.qq.com/eula"
     },
-    "url": "https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.16.6015.exe#/dl.7z",
-    "hash": "350ec48c806d413a110b63996929b39a734c33275f7a0d78109f5ccb0d798ffd",
+    "url": "https://dldir1.qq.com/wework/work_weixin/WeCom_5.0.16.6016.exe#/dl.7z",
+    "hash": "5f5555b9607c4d36af67b8b66eabb49e7e2917a17d6db6c19956c609ae8f3b27",
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\",\"$dir\\Uninstall*\" -Force -Recurse",
     "shortcuts": [
         [
