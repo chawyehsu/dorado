@@ -1,16 +1,16 @@
 {
     "homepage": "https://github.com/ethersphere/beekeeper",
     "description": "Swarm Beekeeper is an orchestrator that can manage a cluster of Bee nodes and call into their API.",
-    "version": "0.39.0",
+    "version": "0.40.0",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ethersphere/beekeeper/releases/download/v0.39.0/beekeeper-windows-amd64.exe#/beekeeper.exe",
-            "hash": "dc72d9c8c83876cf2c66c1d54dbbb8ef2bf6b1593e04b612900f42a900fedfc7"
+            "url": "https://github.com/ethersphere/beekeeper/releases/download/v0.40.0/beekeeper-windows-amd64.exe#/beekeeper.exe",
+            "hash": "6d63d543e8264d2d879a4a6e89c14614254c4ef8d5e13fc835fb0c3e71796778"
         },
         "32bit": {
-            "url": "https://github.com/ethersphere/beekeeper/releases/download/v0.39.0/beekeeper-windows-386.exe#/beekeeper.exe",
-            "hash": "37dae19a8976799869c99bce735871987d6da4b5564d984a59a527e882237353"
+            "url": "https://github.com/ethersphere/beekeeper/releases/download/v0.40.0/beekeeper-windows-386.exe#/beekeeper.exe",
+            "hash": "d9f85a50056db113e268e0749c520f1496c36637eb5fd30ab87bb3c00465b4b7"
         }
     },
     "bin": "beekeeper.exe",
