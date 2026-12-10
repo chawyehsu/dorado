@@ -1,16 +1,16 @@
 {
-    "version": "163.0b1",
+    "version": "163.0b2",
     "description": "Developer builds of Firefox: the popular open source web browser.",
     "homepage": "https://www.mozilla.org/zh-CN/firefox/developer/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b1/win64/zh-CN/Firefox%20Setup%20163.0b1.exe#/firefox-developer.7z",
-            "hash": "sha512:80769c48306048dce63a10cdfbd5f6a63df96a9c14a35636ff5132c62ee9b498a0ccad79205435fceaa0560adc0c7e92c6605b890f9d51924a0ed16aa8696218"
+            "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b2/win64/zh-CN/Firefox%20Setup%20163.0b2.exe#/firefox-developer.7z",
+            "hash": "sha512:3becf4abd1206ec8cb5c005f6a002f16706154cd7a4a757b98739223957aa48d39127e142ed6a35fde6ae9b1cafb7c3e07bb906dbd5f91e2c14073b856e02f52"
         },
         "32bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b1/win32/zh-CN/Firefox%20Setup%20163.0b1.exe#/firefox-developer.7z",
-            "hash": "sha512:e78b9255d4f8d998a4ad56fc9766685912926da59de61056381cdf5bd89c0c4197b81d17f96989d364f484a33b3da207255ae59c341c4ac168a9ef496210ead2"
+            "url": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b2/win32/zh-CN/Firefox%20Setup%20163.0b2.exe#/firefox-developer.7z",
+            "hash": "sha512:dba4f196d99aecc99e86c88589af456fb070b8173be39c04279c10229f56b317ab56f9ddad7fcc0d2e4de7ae9c7f7ce5153d0f3f6fee985564b74be76f175819"
         }
     },
     "extract_dir": "core",
