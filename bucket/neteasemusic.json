@@ -1,19 +1,19 @@
 {
     "homepage": "https://music.163.com/",
     "description": "The official NetEase Cloud Music client.",
-    "version": "3.1.30.205130",
+    "version": "3.1.44.205670",
     "license": {
         "identifier": "EULA",
         "url": "https://music.163.com/html/web2/service.html"
     },
     "architecture": {
         "64bit": {
-            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.30.205130_64.exe#/dl.7z",
-            "hash": "9ae0f1fabc4286bc4121176d864b871e85c7b5bc24b40a41883dd19ecbe6aba5"
+            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_64.exe#/dl.7z",
+            "hash": "33bca136782e4f442220f875df856cac06fba2031fbe741663da0d0a807cda03"
         },
         "32bit": {
-            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.30.205130_32.exe#/dl.7z",
-            "hash": "b38e0448c75451c7f52799153197120a88322a09b080db1489e7917d73bf8ae9"
+            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_32.exe#/dl.7z",
+            "hash": "76a9326ac40aec9020f9c888e29edcbc881fbeaa42cee81d06d6aaab03dafbd6"
         }
     },
     "installer": {
@@ -40,8 +40,8 @@
         ]
     ],
     "checkver": {
-        "url": "https://music.163.com/api/appcustomconfig/get",
-        "jsonpath": "$.data.web-new-download.pc64.downloadUrl",
+        "url": "https://music.163.com/api/pc/package/download/latest?productName=music",
+        "jsonpath": "$.data.downloadUrl",
         "regex": "NeteaseCloudMusic_Music_official_([\\d.]+)_64.exe"
     },
     "autoupdate": {
