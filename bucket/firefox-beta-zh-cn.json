@@ -1,16 +1,16 @@
 {
-    "version": "163.0b2",
+    "version": "163.0b3",
     "description": "Beta builds of Firefox: the popular open source web browser.",
     "homepage": "https://www.mozilla.org/zh-CN/firefox/beta/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b2/win64/zh-CN/Firefox%20Setup%20163.0b2.exe#/firefox-beta.7z",
-            "hash": "sha512:82a822f37c0518891145068a43934a721dac0044632bfecfb29cd3a30fab9895e181e87eb8b5a1ae39c15f0f752492303fd8f66c624fc0bed509804975790852"
+            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b3/win64/zh-CN/Firefox%20Setup%20163.0b3.exe#/firefox-beta.7z",
+            "hash": "sha512:cc81d1d8a35d77c7e3a13a416dd26cfb8686e64f11e5f823a79517a20cf47dcd103e4ede3989bcd25d7caffa7f97be2de772c4f16ebb6d746d926faf98fb4e8f"
         },
         "32bit": {
-            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b2/win32/zh-CN/Firefox%20Setup%20163.0b2.exe#/firefox-beta.7z",
-            "hash": "sha512:59973f72c2a93f5ea7d3a2298101fce404b127fd48e7d1011fe5aaa37b609e4b2fbd6923d46ee25d97f6e6a4d15d4ff0cd37dc5db23e5dc127c514da4d53aafd"
+            "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/163.0b3/win32/zh-CN/Firefox%20Setup%20163.0b3.exe#/firefox-beta.7z",
+            "hash": "sha512:7f54a7445fd6fe0cf525a8f769827d31bc3d942fb3bc57117195744d327c6ad477ed16226de0283ded6c77f46d8344239f82a4bcd9a3bae9884504db7404760a"
         }
     },
     "extract_dir": "core",
