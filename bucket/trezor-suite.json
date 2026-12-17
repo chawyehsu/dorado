@@ -1,5 +1,5 @@
 {
-    "version": "26.11.2",
+    "version": "26.12.1",
     "description": "Trezor Suite application (Trezor Desktop)",
     "homepage": "https://trezor.io/trezor-suite",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-win-x64.exe#/dl.7z",
-            "hash": "sha512:ddf954fe806003c9b2120a5204f9b1e225a8dc4ba173de006b52e50238e6ba50904f1c717ffc6d6cd4601e263e46b7c91c706dd1ffd23f730a0d83714b7e06e0",
+            "url": "https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-win-x64.exe#/dl.7z",
+            "hash": "sha512:f82203fc8afcb8da5a0c5149930165d3283edbee1f949e00b4a4a022a151e781e2c04ca76a95908e1247cceb796061db7fb366a67f18bf08b9fd3c094bb7d5c6",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" -DestinationPath \"$dir\" -Removal",
