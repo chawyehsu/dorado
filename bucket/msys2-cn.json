@@ -12,14 +12,16 @@
     },
     "installer": {
         "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
             "# 0x00: Disable pacman Key Refreshing to speed up the setup: https://github.com/msys2/setup-msys2/issues/45",
             "$postScript = \"$dir\\etc\\post-install\\07-pacman-key.post\"",
             "(Get-Content $postScript) -replace ' --refresh-keys', ' --version' | Set-Content $postScript",
             "# 0x01: MSYS2 Bootstrap",
             "Write-Host 'Bootstrapping MSYS2...' -ForegroundColor Yellow",
             "$msys2Pskill = \"ps -ef | grep '[?]' | awk '{print `$2}' | xargs -r kill\"",
-            "Invoke-ExternalCommand2 -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start -c', \"`\"$msys2Pskill`\"\") | Out-Null",
+            "# Invoke-ExternalCommand strips quotes and splits on switches, so pass a script path instead of an inline -c command",
+            "Set-Content -Path \"$dir\\home\\_scoop_bootstrap.sh\" -Value $msys2Pskill -Encoding ascii",
+            "Invoke-ExternalCommand -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start', '/home/_scoop_bootstrap.sh') | Out-Null",
+            "Remove-Item \"$dir\\home\\_scoop_bootstrap.sh\" -Force",
             "# 0x02: MSYS2 builtin packages update",
             "function Update-MSys2 {",
             "    # Ensure pacman mirrors have been updated",
@@ -36,34 +38,37 @@
             "    Write-Output \"Pacman update logs are recorded in $logPath\"",
             "    Remove-Item $logPath -ea 0",
             "    $ErrorActionPreference = 'Continue'",
+            "    Set-Content -Path \"$dir\\home\\_scoop_update.sh\" -Value $msys2PacmanUpdate -Encoding ascii",
             "    while (!$done) {",
             "        ++$i",
-            "        Invoke-ExternalCommand2 -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start -c', \"`\"$msys2PacmanUpdate`\"\") -ContinueExitCodes @{ 1 = 'Pacman exit with code 1 but it does not matter.'} | Out-Null",
-            "        $done = (Get-Content $logPath) -match $stopSentence | Measure-Object | ForEach-Object { $_.Count -ge $cntSentence }",
+            "        Invoke-ExternalCommand -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start', '/home/_scoop_update.sh') -ContinueExitCodes @{ 1 = 'Pacman exit with code 1 but it does not matter.'} | Out-Null",
+            "        $done = (Get-Content $logPath -ErrorAction SilentlyContinue) -match $stopSentence | Measure-Object | ForEach-Object { $_.Count -ge $cntSentence }",
             "        $done = $done -or ($i -ge $max)",
             "    }",
+            "    Remove-Item \"$dir\\home\\_scoop_update.sh\" -Force",
             "}",
             "Write-Host 'Updating MSYS2...' -ForegroundColor Yellow",
             "Update-MSys2",
             "# 0x03: Restore saved_packages.txt",
             "if (Test-Path \"$persist_dir\\home\\saved_packages.txt\") {",
             "    Write-Host \"To restore installed packages, you need to run 'pacman -S --needed `$(cat /home/saved_packages.txt)' inside MSYS2\" -ForegroundColor DarkCyan",
-            "}",
-            "Remove-Module -Name DoradoUtils"
+            "}"
         ]
     },
     "uninstaller": {
         "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
             "$msys2Pskill = \"ps -ef | grep '[?]' | awk '{print `$2}' | xargs -r kill\"",
             "# 0x00: Stop potential gpg-agent processes",
             "$args1 = \"gpgconf --kill gpg-agent;$msys2Pskill\"",
-            "Invoke-ExternalCommand2 -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start -c', \"`\"$args1`\"\") | Out-Null",
+            "Set-Content -Path \"$dir\\home\\_scoop_gpg.sh\" -Value $args1 -Encoding ascii",
+            "Invoke-ExternalCommand -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start', '/home/_scoop_gpg.sh') | Out-Null",
+            "Remove-Item \"$dir\\home\\_scoop_gpg.sh\" -Force",
             "# 0x01: Generate saved_packages.txt",
-            "Write-Host 'Saving MSYS2 installed packages to /home/saved_packages.txt...' -ForegroundColor Yellow",
+            "Write-Host \"Saving MSYS2 installed packages to /home/saved_packages.txt...\" -ForegroundColor Yellow",
             "$args2 = \"pacman -Qqe | xargs echo > /home/saved_packages.txt;$msys2Pskill\"",
-            "Invoke-ExternalCommand2 -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start -c', \"`\"$args2`\"\") | Out-Null",
-            "Remove-Module -Name DoradoUtils"
+            "Set-Content -Path \"$dir\\home\\_scoop_pkgs.sh\" -Value $args2 -Encoding ascii",
+            "Invoke-ExternalCommand -Path \"$dir\\msys2_shell.cmd\" -ArgumentList @('-msys2 -defterm -here -no-start', '/home/_scoop_pkgs.sh') | Out-Null",
+            "Remove-Item \"$dir\\home\\_scoop_pkgs.sh\" -Force"
         ]
     },
     "env_set": {
