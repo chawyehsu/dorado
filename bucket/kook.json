@@ -1,10 +1,10 @@
 {
-    "version": "0.114.0.0",
+    "version": "0.114.1.0",
     "description": "KOOK, formerly KaiHeiLa, is a voice communication tool that is known as the Chinese Discord",
     "homepage": "https://www.kookapp.cn/",
     "license": "Proprietary",
-    "url": "https://dl.kookapp.cn/assets/release/html_pc/kook_3465/Kook_PC_Setup_v0.114.0.0_b2ZmaWNpYWwuc2l0ZS4uLi5wYw==.exe#/dl.7z",
-    "hash": "01a7420401552aa48d4121eddb2ce015739d09acd7f2506054ba462ecd2cf832",
+    "url": "https://dl.kookapp.cn/assets/release/html_pc/kook_3477/Kook_PC_Setup_v0.114.1.0_b2ZmaWNpYWwuc2l0ZS4uLi5wYw==.exe#/dl.7z",
+    "hash": "dc7e7afefd059b3e82f077b60db473f1f1bbd331713041ee569314f44cdcb5f0",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\`$1\\SquirrelTemp\\app.7z\" -Destination \"$dir\" -Removal",
