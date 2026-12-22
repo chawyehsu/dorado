@@ -1,0 +1,23 @@
+{
+    "version": "1.6.1",
+    "description": "A tiny command-line wallet for the Nano (XNO) cryptocurrency, focused on simplicity.",
+    "homepage": "https://github.com/codesoap/atto",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/codesoap/atto/releases/download/v1.6.1/atto_1.6.1_Windows_amd64.zip",
+            "hash": "436450249ad95c6f0d1509cd9bf3fc04a0c9ca9d1d3064dfb9c808377cf3dfe5"
+        }
+    },
+    "bin": "atto.exe",
+    "checkver": {
+        "github": "https://github.com/codesoap/atto"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/codesoap/atto/releases/download/v$version/atto_$version_Windows_amd64.zip"
+            }
+        }
+    }
+}
