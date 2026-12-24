@@ -1,0 +1,13 @@
+{
+    "version": "1.3",
+    "description": "Small embeddable C compiler backend",
+    "homepage": "https://github.com/dev-saifan/qbe",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dev-saifan/qbe/releases/download/v1.3/qbe-1.3-windows-x86_64.zip",
+            "hash": "669eb4f465c1b91e09cc3bea467a4a52e9b8534e8f6f0bf7d51fa317e0668e09"
+        }
+    },
+    "bin": "qbe.exe"
+}
