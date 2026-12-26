@@ -1,0 +1,15 @@
+{
+    "version": "1.3",
+    "description": "QBE compiler backend.",
+    "homepage": "https://github.com/dev-saifan/qbe",
+    "license": "MIT",
+    "depends": "tcc",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/dev-saifan/qbe/releases/download/v1.3/qbe-1.3-windows-x86_64.zip",
+            "hash": "669eb4f465c1b91e09cc3bea467a4a52e9b8534e8f6f0bf7d51fa317e0668e09"
+        }
+    },
+    "bin": "qbe.exe",
+    "notes": "Requires a C compiler (e.g., tcc, zig, gcc, or clang) to assemble and link QBE output."
+}
