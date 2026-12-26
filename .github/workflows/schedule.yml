@@ -24,7 +24,7 @@ jobs:
       - name: Disable IPv6
         shell: pwsh
         run: |
-          Get-NetAdapter | Disable-NetAdapterBinding -ComponentID ms_tcpip6
+          Get-NetAdapterBinding -ComponentID ms_tcpip6 | Where-Object Enabled | Disable-NetAdapterBinding
       - name: Excavate
         uses: ScoopInstaller/GithubActions@main
         env:
