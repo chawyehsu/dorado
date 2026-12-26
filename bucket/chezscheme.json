@@ -2,10 +2,10 @@
     "homepage": "https://cisco.github.io/ChezScheme",
     "description": "Chez Scheme is both a programming language and an implementation of that language.",
     "license": "Apache-2.0",
-    "version": "10.3.0",
+    "version": "10.4.1",
     "depends": "dark",
-    "url": "https://github.com/cisco/ChezScheme/releases/download/v10.3.0/ChezScheme.exe",
-    "hash": "3cbb49061e01bcc7305642dbd3ebc2d10ca923a1ec66359140fafafea60809d1",
+    "url": "https://github.com/cisco/ChezScheme/releases/download/v10.4.1/ChezScheme10.4.1.exe",
+    "hash": "81c869b0f6a88dfeb37cc3c55198f816b7d08e5740900fef5e985f089476081d",
     "architecture": {
         "64bit": {
             "installer": {
@@ -26,6 +26,6 @@
         "github": "https://github.com/cisco/ChezScheme"
     },
     "autoupdate": {
-        "url": "https://github.com/cisco/ChezScheme/releases/download/v$version/ChezScheme.exe"
+        "url": "https://github.com/cisco/ChezScheme/releases/download/v$version/ChezScheme$version.exe"
     }
 }
