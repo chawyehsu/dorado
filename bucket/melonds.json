@@ -10,8 +10,16 @@
         }
     },
     "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\melonDS.ini\")) {",
-        "    New-Item -Force -Path \"$persist_dir\\melonDS.ini\" -ItemType File -Value 'LastROMFolder=' | Out-Null",
+        "if (!(Test-Path \"$persist_dir\\portable\")) {",
+        "    New-Item \"$persist_dir\\portable\" -ItemType Directory | Out-Null",
+        "    foreach ($file in 'melonDS.toml', 'melonDS.ini') {",
+        "        $old = \"$persist_dir\\$file\"",
+        "        if ((Test-Path $old -PathType Leaf) -and ((Get-Content $old -Raw) -match '\\S')) {",
+        "            Move-Item $old \"$persist_dir\\portable\"",
+        "        } elseif (Test-Path $old) {",
+        "            Remove-Item $old -Recurse -Force",
+        "        }",
+        "    }",
         "}"
     ],
     "bin": "melonDS.exe",
@@ -21,7 +29,7 @@
             "melonDS"
         ]
     ],
-    "persist": "melonDS.ini",
+    "persist": "portable",
     "checkver": {
         "github": "https://github.com/Arisotura/melonDS"
     },
