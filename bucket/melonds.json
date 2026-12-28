@@ -1,17 +1,25 @@
 {
     "homepage": "http://melonds.kuribo64.net",
     "description": "DS emulator, sorta. melonDS aims at providing fast and accurate Nintendo DS emulation",
-    "version": "0.9.5",
+    "version": "1.1",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Arisotura/melonDS/releases/download/0.9.5/melonDS_0.9.5_win_x64.zip",
-            "hash": "289b1644004d8762987dc1daf3a61eedfafb0a5f442801bfb9d2a18299fd39a9"
+            "url": "https://github.com/Arisotura/melonDS/releases/download/1.1/melonDS-1.1-windows-x86_64.zip",
+            "hash": "9f3f8a244103be20b5b657af5b0ed1b2a66bb20a7181476a6d294c9a53d4f8c8"
         }
     },
     "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\melonDS.ini\")) {",
-        "    New-Item -Force -Path \"$persist_dir\\melonDS.ini\" -ItemType File -Value 'LastROMFolder=' | Out-Null",
+        "if (!(Test-Path \"$persist_dir\\portable\")) {",
+        "    New-Item \"$persist_dir\\portable\" -ItemType Directory | Out-Null",
+        "    foreach ($file in 'melonDS.toml', 'melonDS.ini') {",
+        "        $old = \"$persist_dir\\$file\"",
+        "        if ((Test-Path $old -PathType Leaf) -and ((Get-Content $old -Raw) -match '\\S')) {",
+        "            Move-Item $old \"$persist_dir\\portable\"",
+        "        } elseif (Test-Path $old) {",
+        "            Remove-Item $old -Recurse -Force",
+        "        }",
+        "    }",
         "}"
     ],
     "bin": "melonDS.exe",
@@ -21,14 +29,14 @@
             "melonDS"
         ]
     ],
-    "persist": "melonDS.ini",
+    "persist": "portable",
     "checkver": {
         "github": "https://github.com/Arisotura/melonDS"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Arisotura/melonDS/releases/download/$version/melonDS_$version_win_x64.zip"
+                "url": "https://github.com/Arisotura/melonDS/releases/download/$version/melonDS-$version-windows-x86_64.zip"
             }
         }
     }

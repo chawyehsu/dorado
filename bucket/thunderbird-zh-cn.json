@@ -1,16 +1,16 @@
 {
     "description": "Thunderbird is a free email application that’s easy to set up and customize",
     "homepage": "https://www.thunderbird.net/zh-CN/",
-    "version": "156.0.1",
+    "version": "162.0",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://archive.mozilla.org/pub/thunderbird/releases/156.0.1/win64/zh-CN/Thunderbird%20Setup%20156.0.1.exe#/dl.7z",
-            "hash": "sha512:84de2e59a6b5c6cf54760cc1f3b26773f7c9b0b7e97941e087e697751f81e042096188b22d2872932fdeae151651fb551386b403cbc13dc15bed7823450d3d89"
+            "url": "https://archive.mozilla.org/pub/thunderbird/releases/162.0/win64/zh-CN/Thunderbird%20Setup%20162.0.exe#/dl.7z",
+            "hash": "sha512:faa8c5658bbd58dab7cfea52a4f77b9fd8237eccb3093c105fbd0f799f921f88bf058404bc70a38ede3fec11ad2a79d6a33dc0b16da515c075d54b21408c3e63"
         },
         "32bit": {
-            "url": "https://archive.mozilla.org/pub/thunderbird/releases/156.0.1/win32/zh-CN/Thunderbird%20Setup%20156.0.1.exe#/dl.7z",
-            "hash": "sha512:6b842ba211c2ffdee667eba800232da79bc427b0b7439ec02eb85190747e2653f2ba25f14dc6f69ada8d6adb17f539bdd7293bc881f2d1f4c2a0dac2879b62d6"
+            "url": "https://archive.mozilla.org/pub/thunderbird/releases/162.0/win32/zh-CN/Thunderbird%20Setup%20162.0.exe#/dl.7z",
+            "hash": "sha512:49a0d5c2573f1619d1120bc09ed89d785789f2297a95afc78fb07e0c5adef97732bb8b36a11924c1b1e8f6c077b4f42fe9f85a6219e76055a95a863e08121ae3"
         }
     },
     "extract_dir": "core",

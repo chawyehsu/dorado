@@ -1,15 +1,15 @@
 {
     "homepage": "https://www.yuque.com/",
     "description": "Professional note and document repositories",
-    "version": "4.2.1.1333",
+    "version": "4.2.7",
     "license": {
         "identifier": "EULA",
         "url": "https://www.yuque.com/terms"
     },
     "architecture": {
         "64bit": {
-            "url": "https://app.nlark.com/yuque-desktop/4.2.1.1333/BJb9b3ac5707c1430cad5c839db7606e46/Yuque-4.2.1.1333.exe#/Yuque_4.2.1.1333.7z",
-            "hash": "c312c1cebe3d5fb697e28506bff3e1aa6d42382b2854861ce085e2eddc7484e8",
+            "url": "https://app.nlark.com/yuque-desktop/4.2.7/BJ1996b5dce76f4fa3834f38ad25295c0e/Yuque-4.2.7.exe#/Yuque_4.2.7.7z",
+            "hash": "50dda30ece0f11a0813b10b57afa29b16fbac786ac9d016c90d5d771262d362b",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR/app-64.7z\" \"$dir\" -Removal",

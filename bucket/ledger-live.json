@@ -1,12 +1,12 @@
 {
-    "version": "4.21.1",
+    "version": "4.32.1",
     "description": "Ledger Wallet, formerly Ledger Live (Desktop)",
     "homepage": "https://www.ledger.com/ledger-live",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://download.live.ledger.com/ledger-live-desktop-4.21.1-win-x64.exe#/dl.7z",
-            "hash": "sha512:9c599e8f2311a7877af630ede52a2c50980816354df2d3b1d28e21ff16175b26655f31b248f7ac720e88daea4b527ccaae550332eb3105ce5e503a893edb4f2f",
+            "url": "https://download.live.ledger.com/ledger-live-desktop-4.32.1-win-x64.exe#/dl.7z",
+            "hash": "sha512:67bc2d3e94039cd546665cad45a4b8e1b8c24531d4de55c7d0bf7186e9d72d101493458a3ffc29ed074dc979d7fde09cf139995915017b181da143e7345cd999",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" -DestinationPath \"$dir\" -Removal",

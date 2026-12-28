@@ -1,0 +1,61 @@
+{
+    "version": "6.4.1",
+    "description": "An all-in-one anime discovery, tracking, and streaming platform with danmaku support.",
+    "homepage": "https://animeko.org/",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip",
+            "hash": "57620c8a1690141214771b5502eda77be44ef98dee4983a6d505e053275cc9f4"
+        },
+        "arm64": {
+            "url": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip",
+            "hash": "5e01b8d6a28355482b3e7e77b5567eec768bf2e06beea5d2d25546a877bcca88"
+        }
+    },
+    "extract_dir": "Ani",
+    "shortcuts": [
+        [
+            "Ani.exe",
+            "Animeko"
+        ]
+    ],
+    "post_install": [
+        "Remove-Item -LiteralPath \"$dir\\app\\resources\\ani_update.exe\" -Force -ErrorAction SilentlyContinue",
+        "if ($dir -match '[^\\x00-\\x7F]|\\s') {",
+        "    Write-Host ''",
+        "    warn \"Install path '$dir' contains spaces or non-ASCII characters, which may cause Animeko to malfunction. Consider moving Scoop to an ASCII-only path without spaces.\"",
+        "}"
+    ],
+    "post_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    $paths = @(\"$env:APPDATA\\Him188\\Ani\", \"$env:LOCALAPPDATA\\Him188\\Ani\") | Where-Object { Test-Path -LiteralPath $_ }",
+        "    if ($paths) {",
+        "        Write-Host ''",
+        "        if ($purge) {",
+        "            info \"Removing $($paths -join ', ')...\"",
+        "            Remove-Item -LiteralPath $paths -Force -Recurse -ErrorAction SilentlyContinue",
+        "        } else {",
+        "            info \"Data and cache were kept in: $($paths -join ', ')\"",
+        "        }",
+        "    }",
+        "}"
+    ],
+    "notes": [
+        "Animeko is not portable. Data and settings are stored in '%APPDATA%\\Him188\\Ani'; cache is stored in '%LOCALAPPDATA%\\Him188\\Ani'. Run 'scoop uninstall animeko --purge' to remove them.",
+        "The built-in updater (ani_update.exe) has been removed to prevent breaking Scoop's directory structure. Please update Animeko via 'scoop update animeko' (and consider disabling auto-check for updates in settings)."
+    ],
+    "checkver": {
+        "github": "https://github.com/open-ani/animeko"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/open-ani/animeko/releases/download/v$version/ani-$version-windows-x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/open-ani/animeko/releases/download/v$version/ani-$version-windows-aarch64.zip"
+            }
+        }
+    }
+}

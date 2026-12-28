@@ -1,20 +1,20 @@
 {
-    "version": "2.15.0",
+    "version": "2.17.0",
     "description": "ChatGPT in terminal without needing API keys",
     "homepage": "https://github.com/aandrew-me/tgpt",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.15.0/tgpt-amd64.exe#/tgpt.exe",
-            "hash": "9974d187c0e920da9e1a8e9e7d4ad9f138e1919ab1615a2d5bc6675a58162d31"
+            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-amd64.exe#/tgpt.exe",
+            "hash": "8c1d592e8a2166e5c49afe3ee2768cce6110f19efd8a14373d24382c154ad653"
         },
         "32bit": {
-            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.15.0/tgpt-i386.exe#/tgpt.exe",
-            "hash": "1c40a9a672816e5606a4c93935b1dfe9faf87c4da229ec5356df9baf6f12aaee"
+            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-i386.exe#/tgpt.exe",
+            "hash": "3dea5a02d2e87e95976033328fecda9e7a1f973bf74666c32238fbe1aeb18859"
         },
         "arm64": {
-            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.15.0/tgpt-arm64.exe#/tgpt.exe",
-            "hash": "fb12e4213b063ffa13cdfbb4f18e8caf4da8bf9d9d74211c2e5b6fae5facfa95"
+            "url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-arm64.exe#/tgpt.exe",
+            "hash": "6bbbfda32cefe8474b3f021e4453189e5fb12b88e259d777b2feb164e8feb2bd"
         }
     },
     "bin": "tgpt.exe",

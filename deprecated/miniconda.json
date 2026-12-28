@@ -1,28 +1,24 @@
 {
-    "version": "26.7.1-1",
+    "version": "26.10.0-0",
     "homepage": "https://conda.io/miniconda.html",
     "description": "Miniconda is a free minimal installer for conda.",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://repo.anaconda.com/miniconda/Miniconda3-py314_26.7.1-1-Windows-x86_64.exe",
-            "hash": "27f1f8ae8c27bc22bbc383b84bf08c63a20a6e190f3975f3502625b1045330b2"
+            "url": "https://repo.anaconda.com/miniconda/Miniconda3-py314_26.10.0-0-Windows-x86_64.exe",
+            "hash": "c03f90fd8d6138cfce7435b037cf22f320da27c1829b9bd2603c7676059baa6b"
         }
     },
     "installer": {
         "script": [
             "# https://github.com/ScoopInstaller/Scoop/pull/5065",
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
             "Move-Item \"$dir\\$fname\" \"$dir\\..\\setup.exe\" | Out-Null",
-            "Invoke-ExternalCommand2 -Path \"$dir\\..\\setup.exe\" -ArgumentList @('/S', '/InstallationType=JustMe', '/RegisterPython=0', '/AddToPath=0', '/NoRegistry=1', '/NoShortcuts=1', \"/D=$dir\") | Out-Null",
-            "Remove-Module -Name DoradoUtils"
+            "Invoke-ExternalCommand -Path \"$dir\\..\\setup.exe\" -ArgumentList @('/S', '/InstallationType=JustMe', '/RegisterPython=0', '/AddToPath=0', '/NoRegistry=1', '/NoShortcuts=1', \"/D=$dir\") | Out-Null"
         ]
     },
     "uninstaller": {
         "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
-            "Invoke-ExternalCommand2 -Path \"$dir\\Uninstall-Miniconda3.exe\" -ArgumentList @('/S') | Out-Null",
-            "Remove-Module -Name DoradoUtils"
+            "Invoke-ExternalCommand -Path \"$dir\\Uninstall-Miniconda3.exe\" -ArgumentList @('/S') | Out-Null"
         ]
     },
     "bin": "scripts\\conda.exe",

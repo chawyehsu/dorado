@@ -25,7 +25,6 @@
 | Manifest                | Description                                                                                                                                            |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | llvm-mingw              | LLVM/Clang/LLD based **mingw-w64** toolchain.                                                                                                          |
-| miniconda3              | Miniconda3 variant which dose not add the default venv into your PATH unless you activate it with `conda activate base`                                |
 | nuwen-mingw-gcc         | **Minimalist** GCC compiler from STL's [MinGW Distro]. It's **NOT** a full toolchain. No make, gdb, just the _gcc_ and _ld_ for quick-start scenarios. |
 | nvm-windows             | A [nvm-windows] fork that removes elevated permission, for non-admin Scoop users                                                                       |
 | trash                   | Safely move files and folders to recycle bin instead of using `rm -rf`                                                                                 |

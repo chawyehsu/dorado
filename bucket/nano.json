@@ -1,16 +1,16 @@
 {
-    "version": "9.2",
+    "version": "9.4",
     "description": "GNU nano text editor for Windows",
     "homepage": "https://github.com/chawyehsu/nano-for-windows",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.2/nano-9.2-win-64.zip",
-            "hash": "314facd43eb96191e75a827e10bfe4c48e1e39f99d994fd8b49e0ddefb15e0f8"
+            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.4/nano-9.4-win-64.zip",
+            "hash": "69a416fe2f5f66ca521c5a79754a3bb3466e80b28f19aa25ebff6d527d9efe1f"
         },
         "arm64": {
-            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.2/nano-9.2-win-arm64.zip",
-            "hash": "aa46c262482f51114f7ffd4aae54c850287004af2da26b40dbe0f64ff877c322"
+            "url": "https://github.com/chawyehsu/nano-for-windows/releases/download/v9.4/nano-9.4-win-arm64.zip",
+            "hash": "6f5f5f40324eca1c8583a75f94ba27eb5a039440b6511b57393fb2cbe6ef0855"
         }
     },
     "bin": "bin\\nano.exe",
